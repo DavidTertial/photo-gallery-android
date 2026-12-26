@@ -12,6 +12,12 @@ This project focuses on Android fundamentals such as media access, UI compositio
 
 ---
 
+## 📱 Screenshot
+
+<img src="SampleDisplay.png" alt="Photo Gallery screenshot" width="300">
+
+---
+
 ## ✨ Features
 
 - Display photos and videos from device storage

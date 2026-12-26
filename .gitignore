@@ -13,3 +13,15 @@
 .externalNativeBuild
 .cxx
 local.properties
+
+# Editor / OS
+.idea/
+.vscode/
+# Secrets
+.env
+.env.*
+!.env.example
+# Android
+.gradle/
+.kotlin/
+/app/build
